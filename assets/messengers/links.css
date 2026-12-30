@@ -1,0 +1,129 @@
+.messenger-links {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 4px;
+}
+
+.messenger-link {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(17, 17, 17, .10);
+  border-radius: 50%;
+  background: #fff;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+
+.messenger-link:hover {
+  border-color: #d8bad9;
+  background: #fff8ff;
+}
+
+.messenger-link:focus-visible {
+  outline: 2px solid #824287;
+  outline-offset: 2px;
+}
+
+.messenger-link img {
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.header-messengers-label,
+.header-call-icon,
+.header-booking-short {
+  display: none;
+}
+
+.top .header-messengers {
+  padding-left: 8px;
+  border-left: 1px solid var(--line);
+}
+
+@media (max-width: 1050px) {
+  .top .menu { display: none; }
+  .top .burger { display: inline-flex; }
+  .top .cta .hide-on-mobile { display: none; }
+  .top .cta { margin-left: auto; }
+}
+
+@media (max-width: 700px) {
+  .top > .container {
+    padding-inline: clamp(12px, 4vw, 18px);
+  }
+
+  .top .nav-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 8px;
+    min-height: 0;
+    padding-block: 7px;
+  }
+
+  .top .brand-text { display: none; }
+  .top .brand img {
+    width: min(100%, 128px);
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .top .cta,
+  .top .cta-stack {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .top .cta-stack .btn { width: auto; }
+  .top .cta .header-booking {
+    order: -1;
+    min-height: 44px;
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+
+  .top .cta-stack .btn-call,
+  .top .burger {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 14px;
+    justify-content: center;
+  }
+
+  .top .burger span {
+    width: 18px;
+    height: 2px;
+  }
+
+  .header-call-label { display: none; }
+  .header-call-icon { display: block; }
+
+  .top .header-messengers {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    padding: 4px 8px 3px 12px;
+    border: 1px solid rgba(182, 98, 183, .14);
+    border-radius: 16px;
+    background: #fcf5fc;
+  }
+
+  .header-messengers-label {
+    display: block;
+    color: #5c465c;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 365px) {
+  .header-booking-label { display: none; }
+  .header-booking-short { display: inline; }
+}

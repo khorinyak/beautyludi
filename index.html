@@ -771,6 +771,7 @@ h1{
   .trust-label{ font-size: 0.93em; }
 }
   </style>
+  <link rel="stylesheet" href="assets/messengers/links.css">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Салон красоты «Красивые Люди» (Куркино)", "description": "Маникюр, педикюр, стрижки, окрашивание, косметология, депиляция и лазерная эпиляция в Куркино. Онлайн‑запись и консультация в мессенджерах.", "url": "https://sk-krasivyeludi.ru/", "telephone": "+79163658999", "address": {"@type": "PostalAddress", "streetAddress": "Новокуркинское шоссе, 45", "addressLocality": "Москва", "addressCountry": "RU"}, "openingHours": ["Mo-Su 10:00-21:00"], "sameAs": ["https://yandex.ru/maps/-/CHdqm26d", "https://vk.com/beautyludi_salon", "https://t.me/beautyludi", "https://www.youtube.com/@beautyludi"]}</script>
   <!-- Yandex.Metrika counter -->
@@ -807,14 +808,23 @@ h1{
         </nav>
 
         <div class="cta">
-          <a class="btn btn-ghost hide-on-mobile" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn btn-ghost hide-on-mobile" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
           <div class="cta-stack" aria-label="Быстрые действия">
-            <button class="btn btn-ghost btn-call" type="button" data-smart-call data-tel="+79163658999" data-phone="+7 916 365‑89‑99">Позвонить</button>
-            <a class="btn btn-primary header-booking" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Онлайн‑запись</a>
+            <button class="btn btn-ghost btn-call" type="button" data-smart-call data-tel="+79163658999" data-phone="+7 916 365‑89‑99" aria-label="Позвонить" title="Позвонить">
+              <svg class="header-call-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="19" height="19" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A18 18 0 0 1 4 6.1 2 2 0 0 1 6 4h3a2 2 0 0 1 2 1.7 12 12 0 0 0 .6 2.8 2 2 0 0 1-.5 2.1L9.9 11.8a14 14 0 0 0 3.1 3.1l1.2-1.2a2 2 0 0 1 2.1-.5 12 12 0 0 0 2.8.6 2 2 0 0 1 1.7 2.1z" transform="translate(-.5 -1)"/></svg>
+              <span class="header-call-label" data-call-label>Позвонить</span>
+            </button>
+            <a class="btn btn-primary header-booking" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link aria-label="Онлайн‑запись"><span class="header-booking-label">Онлайн‑запись</span><span class="header-booking-short" aria-hidden="true">Запись</span></a>
             <button class="btn btn-ghost hide-on-mobile booking-choose" type="button" aria-label="Выбрать способ записи" data-booking-choose>⋯</button>
           </div>
           <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
+        </div>
+        <div class="header-messengers messenger-links" aria-label="Написать нам" role="group">
+          <span class="header-messengers-label" aria-hidden="true">Написать нам</span>
+          <div class="messenger-links">
+            <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+          </div>
         </div>
       </div>
     </div>
@@ -839,8 +849,11 @@ h1{
       <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Онлайн‑запись</a>
       <button class="btn btn-ghost booking-choose" type="button" data-booking-choose>⋯</button>
       <button class="btn btn-ghost btn-call" type="button" data-smart-call data-tel="+79163658999" data-phone="+7 916 365‑89‑99">Позвонить</button>
-      <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+      <div class="messenger-links" aria-label="Написать нам" role="group">
+        <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+        <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+        <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+      </div>
     </div>
   </div>
 </div>
@@ -897,8 +910,11 @@ h1{
 
             <div class="hero-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">Написать в WhatsApp</a>
-        <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Написать в Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
               <a class="btn btn-ghost" href="https://yandex.ru/maps/-/CHdqm26d" target="_blank" rel="noopener">Яндекс.Карты</a>
             </div>
           </div>
@@ -941,8 +957,11 @@ h1{
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
             </div>
           </div>
 
@@ -957,8 +976,11 @@ h1{
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
             </div>
           </div>
 
@@ -973,8 +995,11 @@ h1{
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
             </div>
           </div>
         
@@ -989,8 +1014,11 @@ h1{
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
             </div>
           </div>
 
@@ -1004,8 +1032,11 @@ h1{
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Записаться онлайн</a>
-              <a class="btn btn-ghost" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-              <a class="btn btn-ghost" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+              <div class="messenger-links" aria-label="Написать нам" role="group">
+                <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+                <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+              </div>
             </div>
           </div>
 
@@ -1078,7 +1109,7 @@ h1{
           <details>
             <summary>Есть ли противопоказания к депиляции?</summary>
             <div class="faq-body">
-              <p>Да. К типовым относятся повреждения кожи (ранки, сильное раздражение), активные воспаления/инфекции, некоторые кожные заболевания, обострение хронических состояний. Если есть сомнения — лучше заранее написать нам в WhatsApp/Telegram и уточнить по Вашей ситуации.</p>
+              <p>Да. К типовым относятся повреждения кожи (ранки, сильное раздражение), активные воспаления/инфекции, некоторые кожные заболевания, обострение хронических состояний. Если есть сомнения — лучше заранее написать нам в WhatsApp, MAX или Telegram и уточнить по Вашей ситуации.</p>
             </div>
           </details>
 
@@ -1128,7 +1159,7 @@ h1{
   <div class="container">
     <div class="section-title">
       <h2>Контакты</h2>
-      <p>Быстрый способ связи — WhatsApp или Telegram. Для записи используйте Яндекс.Карты или Sonline.</p>
+      <p>Напишите нам в WhatsApp, MAX или Telegram. Для записи используйте Яндекс.Карты или Sonline.</p>
     </div>
 
     <div class="contacts">
@@ -1141,8 +1172,11 @@ h1{
       <div class="contacts-links">
         <a class="pill" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Онлайн‑запись</a>
         <a class="pill" href="https://yandex.ru/maps/-/CHdqm26d" target="_blank" rel="noopener">Яндекс.Карты</a>
-        <a class="pill" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="pill" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+        <div class="messenger-links" aria-label="Написать нам" role="group">
+          <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+          <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+          <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+        </div>
         <a class="pill" href="https://vk.com/beautyludi_salon" target="_blank" rel="noopener">VK</a>
         <a class="pill" href="https://www.youtube.com/@beautyludi" target="_blank" rel="noopener">YouTube</a>
         <a class="pill" href="https://avito.ru/brands/e174d8407c6aadffa3e911154cc3d475" target="_blank" rel="noopener">Avito</a>
@@ -1169,8 +1203,11 @@ h1{
   <a class="pill" href="privacy.html">Политика конфиденциальности</a>
   <a class="pill" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Запись</a>
   <a class="pill" href="https://yandex.ru/maps/-/CHdqm26d" target="_blank" rel="noopener">Яндекс.Карты</a>
-  <a class="pill" href="https://wa.me/79163658999" target="_blank" rel="noopener">WhatsApp</a>
-  <a class="pill" href="https://t.me/beautyludi" target="_blank" rel="noopener">Telegram</a>
+  <div class="messenger-links" aria-label="Написать нам" role="group">
+    <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+    <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+    <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+  </div>
   <a class="pill" href="https://vk.com/beautyludi_salon" target="_blank" rel="noopener">VK</a>
 </div>
       </div>
@@ -1230,6 +1267,7 @@ document.getElementById('y').textContent = new Date().getFullYear();
   "links": {
     "booking": "https://widget.sonline.su/ru/services/?placeid=627897517",
     "whatsapp": "https://wa.me/79163658999",
+    "max": "https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo",
     "telegram": "https://t.me/beautyludi",
     "yandexAll": "https://yandex.ru/maps/-/CHdqm26d"
   },
@@ -1261,6 +1299,7 @@ document.querySelectorAll('a[data-booking-link]').forEach(a => {
 
       // Messenger links
       document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a => a.setAttribute('href', EDIT.links.whatsapp));
+      document.querySelectorAll('a[href^="https://max.ru/u/"]').forEach(a => a.setAttribute('href', EDIT.links.max));
       document.querySelectorAll('a[href^="https://t.me/"]').forEach(a => a.setAttribute('href', EDIT.links.telegram));
 
       // Yandex карты
@@ -1736,9 +1775,10 @@ document.addEventListener('click', (e) => {
           }
 
           const ok = await copyText(phone.replace(/\u2011/g,'-')); // replace non-breaking hyphen
-          const prev = btn.textContent;
-          btn.textContent = ok ? 'Скопировано' : 'Номер';
-          setTimeout(() => { btn.textContent = prev; }, 1100);
+          const label = btn.querySelector('[data-call-label]') || btn;
+          const prev = label.textContent;
+          label.textContent = ok ? 'Скопировано' : 'Номер';
+          setTimeout(() => { label.textContent = prev; }, 1100);
         });
       });
     })();

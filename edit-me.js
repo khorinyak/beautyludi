@@ -4,7 +4,7 @@
 //
 // ✅ Что можно менять без “кодинга”:
 // • промокод и текст акции
-// • ссылки (онлайн‑запись / WhatsApp / Telegram / карта / соцсети)
+// • ссылки (онлайн‑запись / WhatsApp / MAX / Telegram / карта / соцсети)
 // • адрес и режим работы
 // • галерея (фото/баннеры)
 //
@@ -23,6 +23,7 @@ window.DEPITERIA_EDIT = {
   links: {
     booking: "https://widget.sonline.su/ru/services/?placeid=627897517",
     whatsapp: "https://wa.me/79163658999",
+    max: "https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo",
     telegram: "https://t.me/beautyludi",
     vk: "https://vk.com/beautyludi_salon",
     youtube: "https://www.youtube.com/@beautyludi",
