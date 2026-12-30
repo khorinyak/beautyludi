@@ -225,7 +225,12 @@
     }
     .foot-grid { display:grid; grid-template-columns: 1.1fr .9fr; gap: 14px; }
     .foot-note { color: var(--muted); font-size: 14px; }
-    .foot-links { display:flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .foot-links { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 10px; justify-content: flex-end; }
+    .foot-platforms { display: flex; flex-wrap: wrap; justify-content: inherit; gap: 6px; width: 100%; }
+    .foot-platforms .wide-logo { width: 36px; }
+    @media (max-width: 480px) {
+      .foot-platforms { display: grid; grid-template-columns: repeat(4, 44px); }
+    }
     .pill {
       padding: 10px 12px; border-radius: 999px;
       border: 1px solid var(--line);
@@ -1200,16 +1205,19 @@ h1{
           </div>
         </div>
         <div class="foot-links">
-  <a class="pill" href="privacy.html">Политика конфиденциальности</a>
-  <a class="pill" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Запись</a>
-  <a class="pill" href="https://yandex.ru/maps/-/CHdqm26d" target="_blank" rel="noopener">Яндекс.Карты</a>
-  <div class="messenger-links" aria-label="Написать нам" role="group">
-    <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
-    <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
-    <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
-  </div>
-  <a class="pill" href="https://vk.com/beautyludi_salon" target="_blank" rel="noopener">VK</a>
-</div>
+          <a class="pill" href="privacy.html">Политика конфиденциальности</a>
+          <a class="pill" href="https://widget.sonline.su/ru/services/?placeid=627897517" target="_blank" rel="noopener" data-booking-link>Запись</a>
+          <div class="foot-platforms" role="group" aria-label="Мессенджеры и другие площадки салона">
+            <a class="messenger-link" href="https://wa.me/79163658999" target="_blank" rel="noopener" aria-label="Написать в WhatsApp" title="WhatsApp"><img src="assets/messengers/whatsapp.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://max.ru/u/f9LHodD0cOICqu4Fw8fTeweXNitnZKyJeW4a3BNuMFORM1YXhQRS_Y-3xbo" target="_blank" rel="noopener" aria-label="Написать в MAX" title="MAX"><img src="assets/messengers/max.webp" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://t.me/beautyludi" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Telegram"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://yandex.ru/maps/-/CHdqm26d" target="_blank" rel="noopener" aria-label="Яндекс Карты" title="Яндекс Карты"><img src="assets/platforms/yandex.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://vk.com/beautyludi_salon" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте"><img src="assets/platforms/vk.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://www.youtube.com/@beautyludi" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><img src="assets/platforms/youtube.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://avito.ru/brands/e174d8407c6aadffa3e911154cc3d475" target="_blank" rel="noopener" aria-label="Авито" title="Авито"><img src="assets/platforms/avito.svg" alt="" width="26" height="26"></a>
+            <a class="messenger-link" href="https://2gis.ru/moscow/geo/70000001032420210" target="_blank" rel="noopener" aria-label="2ГИС" title="2ГИС"><img class="wide-logo" src="assets/platforms/2gis.svg" alt="" width="36" height="26"></a>
+          </div>
+        </div>
       </div>
     </div>
   </footer>
@@ -1304,7 +1312,7 @@ document.querySelectorAll('a[data-booking-link]').forEach(a => {
 
       // Yandex карты
 document.querySelectorAll('a[href*="yandex"]').forEach(a => {
-  const t = (a.textContent || '').trim().toLowerCase();
+  const t = (a.getAttribute('aria-label') || a.textContent || '').trim().toLowerCase();
   if (t.includes('яндекс') || t.includes('маршрут') || t.includes('карты')) {
     a.setAttribute('href', EDIT.links.yandexAll);
   }
